@@ -1,0 +1,5 @@
+# Only affects the Languages bar on GitHub, not how the project runs
+*.css linguist-vendored
+*.scss linguist-vendored
+*.less linguist-vendored
+Shopping_Cart_Solution/assets/** linguist-vendored
