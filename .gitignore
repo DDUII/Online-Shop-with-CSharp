@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.key
+*.pem
+*.pfx
+
+# Visual Studio and build output
+.vs/
+obj/
+*.user
+*.suo
+packages/
+
+# Databases
+*.mdf
+*.ldf
+
+# Installed libraries (the .refresh files tell Visual Studio where to find them)
+Shopping_Cart_Solution/Bin/*
+!Shopping_Cart_Solution/Bin/*.refresh
+
+# System files
+Thumbs.db
+Desktop.ini
+.DS_Store
